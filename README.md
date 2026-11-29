@@ -144,7 +144,7 @@ Designed to make pollutant trends accessible to non-technical stakeholders throu
 <summary><b>🛒 Amazon Clone — HTML & CSS</b></summary>
 <br/>
 
-A responsive frontend clone of the Amazon homepage focused on component reusability.
+A responsive frontend clone of the Amazon homepage focused on Visual Appreance.
 
 | Aspect | Detail |
 |---|---|
